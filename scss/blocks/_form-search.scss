@@ -1,0 +1,32 @@
+.form-search {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+
+    &__btn {
+        display: none;
+        min-height: 52px;
+
+        @media (hover:hover) {
+            &:hover {
+                background-color: $color-free-speech-blue;
+            }
+        }
+
+        &:focus-visible {
+            background-color: $color-free-speech-blue;
+        }
+
+        @include vp-1024 {
+            display: block;
+            font-weight: 500;
+            font-size: 14px;
+            line-height: 18px;
+            background-color: $color-royal-blue-1;
+            color: $color-white;
+            padding: 19px;
+            min-width: 110px;
+        }
+
+    }
+}

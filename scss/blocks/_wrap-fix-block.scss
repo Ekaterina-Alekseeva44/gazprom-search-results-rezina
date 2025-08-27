@@ -1,0 +1,23 @@
+.wrap-fix-block {
+    width: 330px;
+    position: fixed;
+    bottom: 74px;
+    right: 15px;
+    left: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-end;
+    margin: 0 0 0 auto;
+
+
+    @include vp-768 {
+        bottom: 66px;
+        width: 380px;
+        right: 20px;
+        left: unset;
+        gap: 20px;
+    }
+
+   
+}

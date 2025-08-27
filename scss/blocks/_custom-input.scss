@@ -1,0 +1,68 @@
+.custom-input {
+    position: relative;
+    width: 100%;
+    min-height: 52px;
+
+    &__field {
+        padding: 17px;
+        height: 100%;
+        border: 1px solid $color-periwinkle;
+        width: 100%;
+        border-radius: 8px;
+        font-size: 14px;
+        line-height: 18px;
+        font-weight: 400;
+        color: $color-black;
+
+        @include vp-768 {
+            padding: 16px 20px;
+            min-height: 56px;
+        }
+
+       
+            @media (hover:hover) {
+                &:hover {
+                    border: 1px solid $color-blue-zodiac;
+                }
+            }
+
+            &:focus-visible {
+                border: 1px solid $color-royal-blue-1;
+                outline: none;
+            }
+        }
+    
+
+    &__wrapper-btn {
+        position: absolute;
+        transform: translateY(-50%);
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        top: 52%;
+        right: 5%;
+
+        @include vp-768 {
+            right: 3%;
+            top: 48%;
+            gap: 16px;
+        }
+
+    }
+
+    &__btn-search {
+        color: $color-mischka;
+        outline: none;
+
+        @media (hover:hover) {
+            &:hover {
+                color: $color-royal-blue-1;
+            }
+        }
+
+        &:focus-visible {
+            color: $color-royal-blue-1;
+        }
+    }
+
+}

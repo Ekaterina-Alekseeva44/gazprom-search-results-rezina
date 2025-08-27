@@ -1,0 +1,31 @@
+.btn-like {
+    border-radius: 100%;
+    width: 48px;
+    height: 48px;
+    background-color: $color-black-russian;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    outline: none;
+    cursor: pointer;
+
+    @media (hover:hover) {
+        &:hover {
+            background-color: $color-blue-zodiac;
+        }
+    }
+
+    &:focus-visible {
+        background-color: $color-blue-zodiac;
+    }
+
+    &__icon {
+        position: absolute;
+        z-index: 1;
+        display: flex;
+        flex-shrink: 0;
+        align-items: center;
+    }
+}
